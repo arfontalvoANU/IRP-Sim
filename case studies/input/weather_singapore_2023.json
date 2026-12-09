@@ -1,0 +1,14 @@
+{
+  "source": "Open-Meteo Historical Weather API",
+  "model": "era5",
+  "location": "Singapore",
+  "year": 2023,
+  "timezone": "Asia/Singapore",
+  "requested_latitude": 1.3521,
+  "requested_longitude": 103.8198,
+  "returned_latitude": 1.5,
+  "returned_longitude": 103.75,
+  "elevation_m": 46.0,
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.3521&longitude=103.8198&start_date=2022-12-31&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m&timezone=GMT&models=era5&temperature_unit=celsius",
+  "downloaded_utc": "2026-12-09T00:29:17.411802+00:00"
+}
