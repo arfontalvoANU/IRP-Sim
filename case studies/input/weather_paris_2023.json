@@ -1,0 +1,14 @@
+{
+  "source": "Open-Meteo Historical Weather API",
+  "model": "era5",
+  "location": "Paris",
+  "year": 2023,
+  "timezone": "Europe/Paris",
+  "requested_latitude": 48.8566,
+  "requested_longitude": 2.3522,
+  "returned_latitude": 48.75,
+  "returned_longitude": 2.25,
+  "elevation_m": 36.0,
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.8566&longitude=2.3522&start_date=2022-12-31&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m&timezone=GMT&models=era5&temperature_unit=celsius",
+  "downloaded_utc": "2026-12-08T23:24:29.705268+00:00"
+}
